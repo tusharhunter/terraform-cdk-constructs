@@ -70,7 +70,6 @@ jobs:
           path: dist
           overwrite: true
           include-hidden-files: true
-    environment: Build
   package-js:
     needs: build
     runs-on: ubuntu-latest
