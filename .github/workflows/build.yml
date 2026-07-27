@@ -14,8 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      id-token: write
-    outputs:
+          outputs:
       self_mutation_happened: ${{ steps.self_mutation.outputs.self_mutation_happened }}
     env:
       CI: "true"
@@ -63,7 +62,6 @@ jobs:
           path: dist
           overwrite: true
           include-hidden-files: true
-    environment: Build
   package-js:
     needs: build
     runs-on: ubuntu-latest
